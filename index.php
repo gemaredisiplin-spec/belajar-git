@@ -1,3 +1,3 @@
 <?php
-echo "Halo dari development!";
+echo "Halo, ini dari development!";
 ?>
